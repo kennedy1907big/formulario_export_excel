@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title> Formulario-ATA-MICRO</title>
+
+        <link rel="manifest" href="manifest.json">
+        <meta name ="theme-color" content="#0b2c4d">
+        <link rel="apple-touch-icon" href="icon-512.png">
+        <link rel="stylesheet" href="style.css">
+
+        <script src="https://cdn.sheetjs.com/xlsx-0.20.2/package/dist/xlsx.full.min.js"></script>
+
+    </head>
+    <body>
+        <div class="container">
+
+            <h1>Formulario-ATA-MICRO</h1>
+
+            <!--CABEÇALHO-->
+            <div class="card">
+
+                <h2>Informações Gerais</h2>
+
+                <div class="campo">
+                    <label>Data</label>
+                    <input type="date" id="data">
+                </div>
+
+                <div class="campo">
+                    <label>Localidade</label>
+
+                    <select id="localidade">
+                        <option value="">Selecione</option>
+                        <option value="RIBAS">RIBAS</option>
+                        <option value="TRES_LAGOAS">TRÊS LAGOAS</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label>Projeto</label>
+
+                    <select id="projeto">
+                        <option value="">Selecione a localidade</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label>Responsável</label>
+                    <input type="text" id="responsavel">
+                </div>
+
+                <div class="campo">
+                    <label>Departamento</label>
+                    <input type="text" id="departamento">
+                </div>
+
+                <div class="campo">
+                    <label>Função</label>
+                    <input type="text" id="funcao">
+                </div>
+
+                <!--PERGUNTAS-->
+                <div id="formularios"></div>
+
+                <!--BOTOÕES-->
+                <div class="botes">
+
+                    <button onclick="salvarFormulario()">
+                        SALVAR FORMULÁRIO
+                    </button>
+
+                    <button onclick="exportarExcel()">
+                        EXPORTAR EXCEL
+                    </button>
+
+                    <button id="instalBtn" style="display: none;">
+                        INSTALAR APP
+                    </button>
+
+                </div>
+
+            </div>
+
+            <script src="app.js"></script>
+            
+        </div>
+    </body>
+</html>
